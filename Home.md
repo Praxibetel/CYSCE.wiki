@@ -1,0 +1,3 @@
+# Welcome to the ChooseYourStory Chrome Extension wiki!
+
+CYSCE was started as a small CSS project within the stylus/stylish browser extension. The more we styled the site (and scraped around with bots) the more ugly code we got to see. So we started a chrome extension to go to the moon and do the other things. BradinDvorak contributed the majority of the work and Ford diligently stood around and supervised. Together they made lots of fixes and added features to the site which, if left to the current administrative team, would have never been a part of the site.
